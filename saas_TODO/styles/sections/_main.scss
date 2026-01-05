@@ -1,0 +1,19 @@
+@use '../variables/mixins';
+@use '../variables/colors';
+
+.appScreen {
+  @include mixins.flexBoxDirection($flexD: column, $gap: 16px);
+  padding: 24px 16px;
+}
+
+.dateText {
+  @include mixins.flexBoxDirection($flexD: column, $gap: 4px);
+}
+
+#dayOfWeek {
+  @include mixins.font($font-size: 20px, $font-weight: 500);
+}
+
+#date {
+  @include mixins.font($font-size: 15px, $font-weight: 400);
+}

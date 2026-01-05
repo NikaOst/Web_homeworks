@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  padding: 15px;
+  border-radius: 10%;
+  font-size: 20px;
+}
+
+#postsContainer {
+  border: 2px solid gray;
+  border-radius: 5px;
+  width: 76vw;
+  max-height: 200px;
+  min-height: 150px;
+  overflow-y: auto;
+  padding: 20px;
+  background-color: aliceblue;
+  text-align: center;
+}
+
+.loader {
+  width: 48px;
+  height: 48px;
+  border: 5px solid gainsboro;
+  border-bottom-color: transparent;
+  border-radius: 50%;
+  display: inline-block;
+  box-sizing: border-box;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.postId,
+.postTitle {
+  margin-bottom: 10px;
+}
+
+.postId {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.postId::after {
+  content: 'Post';
+}
+
+.postTitle {
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.searchContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 0px;
+  border: none;
+  border-radius: 28px;
+  background-color: rgb(229, 226, 232);
+  padding: 12px 20px;
+}
+
+.searchContainer input {
+  border: none;
+  border-radius: 0px;
+  outline: none;
+  background-color: transparent;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  line-height: 24px;
+}

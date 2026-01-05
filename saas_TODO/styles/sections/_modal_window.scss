@@ -1,0 +1,74 @@
+@use '../variables/mixins';
+@use '../variables/colors';
+
+.modalWindow {
+  @include mixins.position($position: fixed, $bottom: 0, $zindex: 2);
+  @include mixins.border($border-radius: 28px 28px 0 0);
+  background-color: colors.$modalWindowBackground;
+  width: 100%;
+}
+
+.modalWindow form {
+  @include mixins.flexBoxDirection($flexD: column, $gap: 16px);
+  padding: 16px;
+}
+
+.dataInputs {
+  @include mixins.flexBoxDirection($flexD: column, $gap: 16px);
+}
+
+.remindMeContainer,
+.dataInputs input {
+  @include mixins.font($font-weight: 400, $letter-spacing: 0.5px, $line-height: 24px);
+}
+
+.dataInputs input {
+  @include mixins.border($border: 1px solid #79747e, $border-radius: 4px);
+  padding: 16px;
+  color: colors.$dataInputsColor;
+  background-color: colors.$backgroundTranspatent;
+}
+
+.remindMeContainer {
+  @include mixins.flexBox($justify: space-between);
+}
+
+.buttonContainer {
+  @include mixins.flexBox($justify: flex-end, $gap: 8px);
+}
+
+.buttonContainer input {
+  @include mixins.font(
+    $font-size: 14px,
+    $font-weight: 500,
+    $letter-spacing: 0.1px,
+    $line-height: 20px
+  );
+  text-align: center;
+  padding: 10px 24px;
+  cursor: pointer;
+}
+
+.buttonContainer input:first-child {
+  @include mixins.border($border-radius: 100px);
+  background-color: colors.$buttonContainerBackground_1;
+  color: colors.$buttonContainerColor_1;
+}
+
+.buttonContainer input:last-child {
+  @include mixins.border($border: 1px solid #79747e, $border-radius: 100px);
+  background-color: colors.$backgroundTranspatent;
+  color: colors.$buttonContainerColor_2;
+}
+
+#dragHandle {
+  width: 32px;
+  margin: 0 auto;
+}
+
+.blurbackground {
+  @include mixins.position($position: fixed, $zindex: 1);
+  inset: 0;
+  background: colors.$blurbackgroundBackground;
+  pointer-events: auto;
+}

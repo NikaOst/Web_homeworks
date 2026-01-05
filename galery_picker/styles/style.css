@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.frame {
+  width: 500px;
+  height: 500px;
+  overflow: hidden;
+  position: relative;
+}
+.cards {
+  display: grid;
+  grid-auto-flow: column;
+  position: absolute;
+  left: 0;
+  transition: left 0.5s ease;
+}
+.card {
+  width: 500px;
+  height: 500px;
+  background-size: cover;
+  background-position: center;
+}
+
+#root {
+  display: flex;
+  gap: 100px;
+}
+
+.rounds {
+  display: flex;
+  flex-direction: column;
+  gap: 33px;
+}
+
+.rounds > button {
+  width: 100px;
+  height: 100px;
+  border: none;
+  border-radius: 10%;
+  background-color: #ecf0f1;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rounds > button:hover {
+  transform: translateY(-5px);
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.735);
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.buttons > button {
+  padding: 5px;
+  background-color: transparent;
+  cursor: pointer;
+  border: 3px solid black;
+}
+
+.buttons > button:hover {
+  transform: translateY(-2px);
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.735);
+}
+
+.textContainer {
+  border: 2px solid black;
+  width: 700px;
+  height: 500px;
+  margin-bottom: 20px;
+}
+
+.activeBtn {
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.735);
+}

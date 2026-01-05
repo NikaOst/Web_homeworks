@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/6e51d6c25a.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <div class="searchContainer">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input id="searchInput" type="search" placeholder="Поиск..." />
+      <button>Найти</button>
+      <a href="#">Избранное</a>
+    </div>
+    <div class="filter">
+      <div class="genre">
+        <div><input type="checkbox" /><span></span>Драма</div>
+        <div><input type="checkbox" /><span></span>Комедия</div>
+        <div><input type="checkbox" /><span></span>Боевик</div>
+        <div><input type="checkbox" /><span></span>Фантастика</div>
+      </div>
+      <div class="year">
+        <span>от</span>
+        <input type="text" />
+        <span>до</span>
+        <input type="text" />
+      </div>
+      <div class="rate">
+        <span>от</span>
+        <input type="text" />
+        <span>до</span>
+        <input type="text" />
+      </div>
+      <button>Сбросить фильтры</button>
+    </div>
+    <dir>
+      <!-- при нахождении фильмов, отображать их кол-во -->
+      <!-- grid container -->
+      <!-- при показе сетки фильмов внизу появляется кнопка "показать еще" -->
+    </dir>
+  </body>
+  <script src="/scripts/script.js"></script>
+</html>
+
+<!-- Доп. задание: добавить возможность закрыть меню кликом за пределами этого элемента (с затемнением фона). -->

@@ -1,0 +1,47 @@
+@use '../variables/mixins';
+@use '../variables/colors';
+
+#filterData {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+#filterData input[type='radio'] {
+  display: none;
+}
+
+#filterData label {
+  @include mixins.flexBox();
+  @include mixins.border($border: 1px solid #79747e);
+  width: 100%;
+  padding: 10px 0;
+}
+
+#filterData > label:first-child {
+  @include mixins.border($border: 1px solid #79747e, $border-radius: 100px 0 0 100px);
+}
+
+#filterData > label:last-child {
+  @include mixins.border($border: 1px solid #79747e, $border-radius: 0 100px 100px 0);
+}
+
+#filterData span {
+  @include mixins.font(
+    $font-size: 14px,
+    $font-weight: 500,
+    $letter-spacing: 0.1px,
+    $line-height: 20px
+  );
+}
+
+#filterData i {
+  display: none;
+}
+
+#filterData label:has(input[type='radio']:checked) {
+  background-color: colors.$filterDataChecked;
+}
+
+#filterData label:has(input[type='radio']:checked) i {
+  @include mixins.flexBox($display: inline-flex);
+}

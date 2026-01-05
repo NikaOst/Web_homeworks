@@ -1,0 +1,41 @@
+@mixin flexBoxDirection($display: flex, $flexD: row, $gap: 0px) {
+  display: $display;
+  flex-direction: $flexD;
+  gap: $gap;
+}
+
+@mixin flexBox($display: flex, $align: center, $justify: center, $flexD: row, $gap: 0px) {
+  display: $display;
+  align-items: $align;
+  justify-content: $justify;
+  flex-direction: $flexD;
+  gap: $gap;
+}
+
+@mixin position(
+  $position: relative,
+  $right: none,
+  $bottom: none,
+  $left: none,
+  $top: none,
+  $zindex: 0
+) {
+  position: $position;
+  right: $right;
+  left: $left;
+  bottom: $bottom;
+  top: $top;
+  z-index: $zindex;
+}
+
+@mixin border($border: none, $border-radius: 0px) {
+  border: $border;
+  border-radius: $border-radius;
+}
+
+@mixin font($font-size: 16px, $font-weight: 0, $letter-spacing: 0px, $line-height: normal) {
+  font-size: $font-size;
+  font-weight: $font-weight;
+  letter-spacing: $letter-spacing;
+  line-height: $line-height;
+}

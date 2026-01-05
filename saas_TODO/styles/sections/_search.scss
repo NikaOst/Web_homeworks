@@ -1,0 +1,16 @@
+@use '../variables/mixins';
+@use '../variables/colors';
+
+.searchContainer {
+  @include mixins.flexBox($justify: space-between);
+  @include mixins.border($border-radius: 28px);
+  background-color: colors.$searchContainerBackground;
+  padding: 12px 20px;
+}
+
+.searchContainer input {
+  @include mixins.border();
+  outline: none;
+  background-color: colors.$backgroundTranspatent;
+  @include mixins.font($font-weight: 400, $letter-spacing: 0.5px, $line-height: 24px);
+}

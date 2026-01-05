@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+    <script src="https://kit.fontawesome.com/6e51d6c25a.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="appScreen">
+      <div class="dateText">
+        <span id="dayOfWeek"></span>
+        <span id="date"></span>
+      </div>
+      <div class="searchContainer">
+        <input id="searchInput" type="search" placeholder="Search..." />
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+      <form id="filterForm">
+        <div id="filterData">
+          <label>
+            <i class="fa-solid fa-check"></i>
+            <input type="radio" name="filter" value="all" />
+            <span>All tasks</span>
+          </label>
+          <label>
+            <i class="fa-solid fa-check"></i>
+            <input type="radio" name="filter" value="active" />
+            <span>Active</span>
+          </label>
+          <label>
+            <i class="fa-solid fa-check"></i>
+            <input type="radio" name="filter" value="completed" />
+            <span>Completed</span>
+          </label>
+        </div>
+      </form>
+      <div class="tasksList">
+        <button id="addNewTaskBtn"><i class="fa-solid fa-pencil"></i></button>
+      </div>
+    </div>
+    <div class="modalWindow" hidden="true">
+      <form id="addTaskForm">
+        <img id="dragHandle" src="./assets/icons/Drag handle.svg" alt="Drag handle.svg" />
+        <div class="dataInputs">
+          <input name="description" type="text" placeholder="Description" required />
+          <input name="date" type="datetime-local" placeholder="Date" required />
+        </div>
+        <div class="remindMeContainer">
+          <span>Remind me</span>
+          <img src="./assets/icons/Switch.svg" alt="Switch.svg" />
+        </div>
+        <div></div>
+        <div class="buttonContainer">
+          <input type="submit" value="Add" />
+          <input name="resetBtn" type="reset" value="Сancel" />
+        </div>
+      </form>
+    </div>
+    <div class="blurbackground" hidden="true"></div>
+  </body>
+  <script src="/scripts/script.js"></script>
+</html>

@@ -1,0 +1,17 @@
+@use './sections/modal_window';
+@use './sections/main';
+@use './sections/search';
+@use './sections/filter';
+@use './sections/tasks';
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+}
+
+body {
+  height: 100vh;
+}
